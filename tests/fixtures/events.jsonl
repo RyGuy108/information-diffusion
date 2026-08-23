@@ -1,0 +1,1 @@
+{"schema_version":"1","event_id":"cpi-synthetic-2025-01","event_type":"CPI","scheduled_at":"2025-01-15T14:30:00Z","released_at":"2025-01-15T14:30:00Z","actual":"3.1","consensus":"2.9","unit":"percent_yoy","source":"synthetic-fixture","source_revision":"v1","retrieved_at":"2025-01-16T00:00:00Z"}
