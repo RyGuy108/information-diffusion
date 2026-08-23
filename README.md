@@ -9,26 +9,6 @@ futures. The current implementation uses synthetic data only. It establishes str
 data contracts, deterministic event alignment, provider-neutral quality audits, control-adjusted
 event studies, and a leakage-aware lead-lag baseline before any real-data or trading claim.
 
-## Current scope
-
-- Phase 0: research charter, estimands, data contracts, and feasibility gates.
-- Phase 1: strict event and top-of-book quote ingestion with event-time alignment.
-- Phase 2: content-addressed raw archives and deterministic build artifacts.
-- Phase 3: exchange/receive-clock preservation, quality audits, purged splits, and causal contract
-  selection.
-- Phase 4: training-control normal returns, abnormal returns, and event-level uncertainty.
-- Phase 5: prespecified lead-lag OLS with HC1 errors and validation evaluation.
-- Phase 6: static and expanding-window validation predictions with a quote-based execution reference.
-- Phase 7A: profiled Python alignment plus a C++20 structure-of-arrays replay kernel with parity tests.
-- Phase 8 gate: evaluated and intentionally blocked until audited real data supports ML.
-- Phase 9: reproducible workflows, CI, real-data runbook, and interview narrative.
-- Synthetic fixtures and correctness tests only; the licensed provider adapter remains blocked.
-
-The local reference implementation is complete. Real-sample inference, licensed feed integration,
-full-depth/queue simulation, and an untouched real economic test require external datasets and remain
-an empirical extension. Synthetic execution output and local microbenchmarks are engineering
-evidence, not evidence of tradable alpha or production HFT performance.
-
 ## Quick start
 
 ```bash
@@ -71,13 +51,6 @@ make benchmark-report
 ```
 
 The two kernels must pass `make cpp-parity` before their timings are compared.
-
-## Research boundary
-
-This is an event study, not a stock-prediction notebook. A future strategy must observe a signal,
-wait through explicit market-data, computation, and order-routing latency, transact at executable
-quotes, and remain profitable on chronologically unseen events after fees and slippage. Until that
-gate is passed, results describe price discovery rather than deployable alpha.
 
 See:
 
